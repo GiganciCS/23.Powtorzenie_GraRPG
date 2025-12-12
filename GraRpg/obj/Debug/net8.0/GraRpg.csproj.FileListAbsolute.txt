@@ -1,0 +1,14 @@
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\23.Powtorka-OOP_GraRPG\zaj\GraRpg\bin\Debug\net8.0\GraRpg.exe
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\23.Powtorka-OOP_GraRPG\zaj\GraRpg\bin\Debug\net8.0\GraRpg.deps.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\23.Powtorka-OOP_GraRPG\zaj\GraRpg\bin\Debug\net8.0\GraRpg.runtimeconfig.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\23.Powtorka-OOP_GraRPG\zaj\GraRpg\bin\Debug\net8.0\GraRpg.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\23.Powtorka-OOP_GraRPG\zaj\GraRpg\bin\Debug\net8.0\GraRpg.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\23.Powtorka-OOP_GraRPG\zaj\GraRpg\obj\Debug\net8.0\GraRpg.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\23.Powtorka-OOP_GraRPG\zaj\GraRpg\obj\Debug\net8.0\GraRpg.AssemblyInfoInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\23.Powtorka-OOP_GraRPG\zaj\GraRpg\obj\Debug\net8.0\GraRpg.AssemblyInfo.cs
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\23.Powtorka-OOP_GraRPG\zaj\GraRpg\obj\Debug\net8.0\GraRpg.csproj.CoreCompileInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\23.Powtorka-OOP_GraRPG\zaj\GraRpg\obj\Debug\net8.0\GraRpg.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\23.Powtorka-OOP_GraRPG\zaj\GraRpg\obj\Debug\net8.0\refint\GraRpg.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\23.Powtorka-OOP_GraRPG\zaj\GraRpg\obj\Debug\net8.0\GraRpg.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\23.Powtorka-OOP_GraRPG\zaj\GraRpg\obj\Debug\net8.0\GraRpg.genruntimeconfig.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#_01W\23.Powtorka-OOP_GraRPG\zaj\GraRpg\obj\Debug\net8.0\ref\GraRpg.dll
